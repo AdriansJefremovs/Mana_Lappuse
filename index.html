@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
+  <title>Mana lappuse</title>
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+</head>
+
+<body>
+  <header id="top" class="p-3 mb-3 border-bottom bg-light">
+    <div class="container">
+      <div class="d-flex flex-wrap align-items-center justify-content-between">
+        <a href="#" class="d-flex align-items-center mb-2 mb-lg-0 text-dark text-decoration-none">
+          <span class="fs-4 fw-bold">
+            <i class="bi bi-house-fill me-2"></i>Mana lappuse
+          </span>
+        </a>
+        <nav>
+          <ul class="nav">
+            <li class="nav-item"><a href="#about" class="nav-link">Par mani</a></li>
+            <li class="nav-item"><a href="#skills" class="nav-link">Prasmes</a></li>
+            <li class="nav-item"><a href="#gallery" class="nav-link">Fotogrāfijas</a></li>
+            <li class="nav-item"><a href="#footer" class="nav-link">Kontakti</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <section id="about" class="py-5 text-center bg-light">
+    <div class="container">
+      <h2 class="fw-bold">Par mani</h2>
+      <p class="mt-3">Mani interesē radošums un tehnoloģijas. Uz manām interesēm ietekmi atstāj mūzika, sports, filmas
+        un māksla — tās veido manu gaumi un domāšanas veidu.
+      </p>
+
+      <p>
+        Veidoju darbus, kas ir funkcionāli un vizuāli sakārtoti. Strādāju ar dizainu, pievēršu uzmanību detaļām un
+        uzlaboju risinājumus, līdz tie strādā precīzi. Priekšroku dodu vienkāršai struktūrai un mūsdienīgam stilam.
+      </p>
+
+      <p>
+        Šī mājaslapa parāda manas prasmes, intereses un pieeju darbam. Tā tiek regulāri papildināta un attīstīta.</p>
+    </div>
+  </section>
+
+  <section id="skills" class="py-5">
+    <div class="container">
+      <h2 class="text-center fw-bold">Prasmes un intereses</h2>
+
+      <div class="row mt-5 g-4">
+
+        <div class="col-md-3 text-center">
+          <i class="bi bi-music-note-beamed fs-1"></i>
+          <h5 class="mt-3">Mūzika</h5>
+          <p class="mt-2 text-muted">
+            Patīk klausīties dažādus žanrus un veselus albumus, ne tikai atsevišķas dziesmas. Interesanti salīdzināt, kā
+            atšķiras skanējums, noskaņa un idejas dažādos stilos.
+          </p>
+        </div>
+
+        <div class="col-md-3 text-center">
+          <i class="bi bi-trophy fs-1"></i>
+          <h5 class="mt-3">Sports</h5>
+          <p class="mt-2 text-muted">
+            Patīk braukt ar riteni un nodarboties ar svarcelšanu. Riteņbraukšana palīdz izturībai, bet svarcelšana
+            attīsta spēku un disciplīnu.
+          </p>
+        </div>
+
+        <div class="col-md-3 text-center">
+          <i class="bi bi-film fs-1"></i>
+          <h5 class="mt-3">Filmas</h5>
+          <p class="mt-2 text-muted">
+            Patīk skatīties leģendāras filmas, kuras ir ietekmējušas kino vēsturi. Tās palīdz labāk saprast, kā veidojas
+            kvalitatīvs stāsts un vizuālais stils.
+          </p>
+        </div>
+
+        <div class="col-md-3 text-center">
+          <i class="bi bi-brush fs-1"></i>
+          <h5 class="mt-3">Māksla</h5>
+          <p class="mt-2 text-muted">
+            Patīk baudīt labu mākslu — gan klasisku, gan mūsdienīgu. Tā paplašina skatījumu un ļauj ieraudzīt idejas
+            dažādās formās.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery" class="py-5 bg-light">
+    <div class="container">
+      <h2 class="fw-bold text-center">Fotogrāfijas</h2>
+
+      <div id="photoCarousel" class="carousel slide mt-4" data-bs-ride="carousel">
+        <div class="carousel-inner">
+
+          <div class="carousel-item active">
+            <img src="photo1.jpg" class="d-block w-100 rounded" alt="Photo 1">
+          </div>
+
+          <div class="carousel-item">
+            <img src="photo2.jpg" class="d-block w-100 rounded" alt="Photo 2">
+          </div>
+
+          <div class="carousel-item">
+            <img src="photo3.jpg" class="d-block w-100 rounded" alt="Photo 3">
+          </div>
+
+        </div>
+
+        <button class="carousel-control-prev" type="button" data-bs-target="#photoCarousel" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon"></span>
+        </button>
+
+        <button class="carousel-control-next" type="button" data-bs-target="#photoCarousel" data-bs-slide="next">
+          <span class="carousel-control-next-icon"></span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <footer id="footer" class="py-5 bg-dark text-light">
+    <div class="container text-center">
+      <p class="mb-3 text-muted">© 2026 Mana lappuse</p>
+
+      <div class="mb-4 text-muted">
+        <a href="https://www.youtube.com/Vsauce" class="text-reset mx-2 text-decoration-none">
+          <i class="bi bi-youtube fs-5"></i>
+        </a>
+        <a href="https://open.spotify.com/artist/7M1FPw29m5FbicYzS2xdpi" class="text-reset mx-2 text-decoration-none">
+          <i class="bi bi-spotify fs-5"></i>
+        </a>
+        <a href="https://www.instagram.com/tomplatz/" class="text-reset mx-2 text-decoration-none">
+          <i class="bi bi-instagram fs-5"></i>
+        </a>
+      </div>
+
+      <a href="#top" class="text-muted text-decoration-none d-block small">Uz augšu ↑</a>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

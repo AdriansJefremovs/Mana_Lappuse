@@ -1,0 +1,114 @@
+body {
+  font-family: 'Manrope', sans-serif;
+  background-color: #0b1220;
+  color: #f8fafc;
+  line-height: 1.6;
+}
+
+p {
+  color: #cbd5e1;
+}
+
+.text-muted {
+  color: #cbd5e1 !important;
+}
+
+h1, h2, h3, h4 {
+  font-family: "Montserrat", sans-serif;
+  color: #ffffff;
+}
+
+section h2 {
+  border-bottom: 2px solid #38bdf8;
+  display: inline-block;
+  padding-bottom: 5px;
+  margin-bottom: 30px;
+}
+
+header {
+  background-color: #ffffff !important;
+  border-bottom: 1px solid #ccc;
+}
+
+header nav .nav-link {
+  color: #333 !important;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+header nav .nav-link:hover {
+  color: #38bdf8 !important;
+  text-decoration: underline;
+}
+
+section {
+  padding: 60px 0;
+}
+
+#about {
+  background: linear-gradient(to right, #111827, #1e293b) !important;
+  border-radius: 15px;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 40px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+}
+
+#skills h2 {
+  color: #ffffff !important;
+}
+
+#skills .col-md-3 {
+  background-color: #111827;
+  border-radius: 15px;
+  padding: 20px;
+  border: 1px solid #1f2937;
+  transition: 0.3s; 
+}
+
+#skills .col-md-3 i {
+  color: #38bdf8;
+}
+
+#skills .col-md-3:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5);
+}
+
+#gallery {
+ background-color: #ffffff !important;
+  color: #000000;
+}
+
+#gallery h2 {
+  color: #000000 !important;
+  text-align: center;
+}
+
+
+#photoCarousel {
+  background-color: #111827;
+  border-radius: 15px;
+  padding: 15px;
+}
+
+#photoCarousel img {
+  border-radius: 10px;
+}
+
+.carousel-item {
+  transition: 0.5s ease-in-out;
+}
+
+footer {
+  background: linear-gradient(to right, #111827, #1e293b) !important;
+  border-top: 1px solid #1f2937;
+  color: #cbd5e1;
+}
+
+footer a {
+  color: #cbd5e1;
+  font-size: 24px;
+  transition: 0.3s;
+text-decoration: none
+}
